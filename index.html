@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ember &amp; Thyme — Wood-Fired Restaurant</title>
+    <meta name="description"content="Seasonal wood-fired cooking, handmade pasta and warm hospitality. Book your table at Ember & Thyme."/>
+    <!-- Open Graph: replace https://example.com with your real website address -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ember &amp; Thyme" />
+    <meta property="og:title" content="Ember &amp; Thyme — Wood-Fired Restaurant"/>
+    <meta property="og:description"content="Seasonal wood-fired cooking, handmade pasta and warm hospitality."/>
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:image"content="https://example.com/images/hero-steak.jpg"/>
+    <meta property="og:image:width" content="1792" />
+    <meta property="og:image:height" content="1008" />
+    <meta property="og:image:alt" content="Wood-fired ribeye steak with rosemary"/>
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Ember &amp; Thyme — Wood-Fired Restaurant"
+    />
+    <meta
+      name="twitter:description"
+      content="Seasonal wood-fired cooking, handmade pasta and warm hospitality."
+    />
+    <meta
+      name="twitter:image"
+      content="https://example.com/images/hero-steak.jpg"
+    />
+    <link rel="canonical" href="https://example.com/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Ember & Thyme",
+        "servesCuisine": ["Modern European", "Wood-fired"],
+        "priceRange": "$$$"
+      }
+    </script>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <span class="logo">Ember &amp; Thyme</span>
+        <nav class="links">
+          <a href="#menu">Menu</a><a href="#story">Our Story</a
+          ><a href="#visit">Visit</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="img-wrap shimmer hero-img">
+        <img
+          src="images/hero-steak.jpg"
+          alt="Wood-fired ribeye steak with rosemary"
+          width="1792"
+          height="1008"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Wood-fired · Seasonal · Local</p>
+        <h1>
+          Cooked over <span class="shimmer-text">open flame</span>, served with
+          heart.
+        </h1>
+        <p class="lead">
+          Seasonal wood-fired cooking, handmade pasta and warm hospitality. Book
+          your table at Ember &amp; Thyme.
+        </p>
+        <a href="#visit" class="btn">Reserve a table</a>
+      </div>
+    </section>
+
+    <section id="menu" class="container section">
+      <h2>Signature dishes</h2>
+      <p class="muted">
+        A taste of what's coming out of our kitchen this season.
+      </p>
+      <div class="grid">
+        <article class="card">
+          <div class="img-wrap shimmer square">
+            <img
+              src="images/dish-pasta.jpg"
+              alt="Truffle Tagliatelle"
+              width="1024"
+              height="1024"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Truffle Tagliatelle</h3>
+              <span class="price">$28</span>
+            </div>
+            <p class="muted">
+              Hand-cut egg pasta, black truffle, aged parmesan.
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="img-wrap shimmer square">
+            <img
+              src="images/dish-salmon.jpg"
+              alt="Lemon Butter Salmon"
+              width="1024"
+              height="1024"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Lemon Butter Salmon</h3>
+              <span class="price">$34</span>
+            </div>
+            <p class="muted">
+              Seared Atlantic salmon, asparagus, beurre blanc.
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="img-wrap shimmer square">
+            <img
+              src="images/dish-dessert.jpg"
+              alt="Molten Chocolate Cake"
+              width="1024"
+              height="1024"
+              loading="lazy"
+            />
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <h3>Molten Chocolate Cake</h3>
+              <span class="price">$14</span>
+            </div>
+            <p class="muted">
+              Dark chocolate, raspberries, vanilla bean ice cream.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="story" class="container section split">
+      <div class="img-wrap shimmer wide rounded">
+        <img
+          src="images/interior.jpg"
+          alt="Candlelit dining room with glowing wood oven"
+          width="1472"
+          height="1104"
+          loading="lazy"
+        />
+      </div>
+      <div>
+        <h2>Our story</h2>
+        <p class="muted">
+          Ember &amp; Thyme began with a single wood oven and a simple belief:
+          the best food is honest food. We cook with what local farms bring us
+          each morning, letting fire and time do the rest.
+        </p>
+      </div>
+    </section>
+
+    <footer id="visit" class="footer">
+      <div class="container info">
+        <div>
+          <h3>Hours</h3>
+          <p class="muted">Tue – Sun · 5pm – 11pm</p>
+        </div>
+        <div>
+          <h3>Location</h3>
+          <p class="muted">12 Hearth Lane, Old Town</p>
+        </div>
+        <div>
+          <h3>Reservations</h3>
+          <p class="muted">hello@emberandthyme.com</p>
+        </div>
+      </div>
+      <p class="copy">© <span id="year"></span> Ember &amp; Thyme</p>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
